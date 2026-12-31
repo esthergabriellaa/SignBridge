@@ -1,4 +1,4 @@
-**SIMPLYNEXT**
+**SIGNBRIDGE**
 
 
 
@@ -12,12 +12,14 @@
 | :---------------------- | :-------------------------------------------- |
 | **Code**                | `RDM`                                         |
 | **Status**              | Live                                          |
-| **Last reviewed**       | 2026-08-30                                    |
+| **Last reviewed**       | 2026-12-31                                    |
 | **Source of truth for** | Onboarding, environment setup, project status |
 | **Related**             | [`RIX`](ref_index.md) · [`CLD`](CLAUDE.md)    |
 
 **Summary.** Real-time sign-language translation from ordinary camera video, with no gloves and no
 wearables. Built for the SimplifyNext Agentic AI Hackathon 2026.
+
+**Demo video:** [`DMO_S1`](demo/README.md#1-demo-video).
 
 **For the team.** This is the human entry point. [`RIX`](ref_index.md) records where every document
 lives and how to cite any section of it; read it before this file. Sections
@@ -91,6 +93,12 @@ placeholder as its update trigger fires.
 Before writing any document or code: [`CLD_S3`](CLAUDE.md#3-document-rules) and
 [`CLD_S5`](CLAUDE.md#5-conduct-on-this-project).
 
+
+
+
+## 2.3. Demo Video
+The SignBridge demo video folder is linked in [`DMO_S1`](demo/README.md#1-demo-video).
+
 ---
 
 
@@ -109,7 +117,7 @@ breaks the flow of conversation.
 
 
 ## 3.2. The Product
-SimplyNext reads sign language from an ordinary camera and produces conversational text or audio.
+SignBridge reads sign language from an ordinary camera and produces conversational text or audio.
 Perception runs locally — subject tracking, landmark extraction, segmentation and recognition — and
 an agentic layer on AWS Bedrock assembles, critiques and, **where confidence is low, refuses to
 guess and requests a repair instead**.
@@ -134,10 +142,12 @@ Technical direction and supporting evidence: [`ARC`](plan/ARC_architecture.md).
 
 # 4. REPOSITORY LAYOUT
 ```text
-SimplyNext/
+SignBridge/
 ├── README.md               RDM      human entry point
 ├── ref_index.md            RIX      registry · addressing scheme · formatting rules
 ├── CLAUDE.md               CLD      rules for AI agents
+├── demo/                            demo video link
+│   └── README.md           DMO      Dropbox demo folder
 │
 ├── plan/                            what the team is building  ← source of truth
 │   ├── scribbles.md        SCR      raw ideation, product intent
@@ -237,8 +247,8 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 ## 6.2. Getting the Repository
 ```bash
-git clone <this-repo>
-cd SimplyNext
+git clone https://github.com/esthergabriellaa/SignBridge.git
+cd SignBridge
 ```
 
 **The four reference clones under `ref_repo/` are not in this repository.** `.gitignore` excludes

@@ -12,7 +12,7 @@
 | :---------------------- | :--------------------------------------------------------- |
 | **Code**                | `RIX`                                                      |
 | **Status**              | Live                                                       |
-| **Last reviewed**       | 2026-08-30                                                 |
+| **Last reviewed**       | 2026-12-31                                                 |
 | **Source of truth for** | Document locations, addressing scheme, markdown formatting |
 | **Related**             | [`CLD`](CLAUDE.md) · [`RDM`](README.md)                    |
 
@@ -117,6 +117,9 @@ version control tracks — [`RIX_S5.2`](#52-what-version-control-tracks).
     *SoT for:* OpenPose repository analysis
 16. **`OPS`** — `doc/OPS_openpose_synthesis.md` · *Status:* Live
     *Contents:* Short synthesis of OpenPose and the record of its rejection; defers to `OPR`
+17. **`DMO`** — `demo/README.md` · *Status:* Live
+    *Contents:* SignBridge demo video folder link supplied by the repository owner
+    *SoT for:* Demo video location
 
 
 
@@ -498,11 +501,13 @@ the team and actionable by the assistant.
 
 # 5. DIRECTORY MAP
 ```text
-SimplyNext/
+SignBridge/
 ├── ref_index.md                          RIX — registry, addressing, formatting
 ├── README.md                             RDM — human entry point
 ├── CLAUDE.md                             CLD — rules for AI agents
 ├── .gitignore                            excludes every clone under ref_repo/
+├── demo/                                 demo video link
+│   └── README.md                         DMO
 │
 ├── plan/                                 what the team is building
 │   ├── scribbles.md                      SCR — raw ideation (product intent)
@@ -604,3 +609,7 @@ The consequences, in order of how often they bite:
    clone they describe in `ref_repo/`; syntheses live in `doc/`. Added
    [`RIX_S5.2`](#52-what-version-control-tracks) for the `.gitignore` rules that exclude the clones
    while tracking the reports, and redrew the directory map.
+
+5. **2026-12-31** · *Author:* Codex
+   *Change:* Registered `DMO` for the owner-supplied demo link and updated the directory map
+   for the SignBridge repository name.
